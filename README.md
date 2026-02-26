@@ -28,6 +28,7 @@ This is a collection of awesome things (preferably open source) to make your jou
 ## Documents
 
  - [DocumentCloud](https://www.documentcloud.org) - DocumentCloud is a catalog of primary source documents and a tool for annotating, organizing and publishing them on the web.
+ - [Epstein Exposed](https://epsteinexposed.com) - Searchable database of Jeffrey Epstein DOJ case files with 2M+ documents, network analysis, and document integrity verification.
 
 ## Maps
 
