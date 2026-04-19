@@ -17,6 +17,7 @@ This is a collection of awesome things (preferably open source) to make your jou
 
 ## Data Processing
 
+ - [Helium MCP](https://github.com/connerlambden/helium-mcp) - Free remote MCP server giving AI assistants structured bias scores (31 dimensions) for 3.2M+ articles from 5,000+ sources, plus balanced multi-source synthesis.
  - [Open Refine](http://openrefine.org/) - Tool for working with messy data (cleaing, transforming, filtering, etc.).
  - [Mr. DataConverter](https://shancarter.github.io/mr-data-converter/) - Converts Excel data into a web-friendly formats (HTML, JSON and XML).
  - [csvkit](http://csvkit.readthedocs.org/en/0.9.1/) - Suite of command line tools for converting to and working with CSV files.
