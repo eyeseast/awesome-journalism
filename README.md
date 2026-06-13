@@ -48,5 +48,9 @@ This is a collection of awesome things (preferably open source) to make your jou
  - [CardKit](https://github.com/times/cardkit) - CardKit is flexible, SVG image / card creation tool, with simple configuration options, which is easy to extend.
  - [Quotable](https://github.com/nprapps/quotable) - Quotable is an app that lets you make sharable images out of quotations.
 
+## News Discovery
+
+ - [Albis](https://www.albis.news/?utm_source=awesome_journalism_eyeseast&utm_medium=github_pr&utm_campaign=launch_directory) - News-intelligence feed for spotting global stories, coverage gaps, and framing differences your usual feed may miss.
+
 ## Resources
 - [Awesome Science Writing](https://github.com/HussainAther/awesome-science-writing) - Resources for science writers
