@@ -48,5 +48,10 @@ This is a collection of awesome things (preferably open source) to make your jou
  - [CardKit](https://github.com/times/cardkit) - CardKit is flexible, SVG image / card creation tool, with simple configuration options, which is easy to extend.
  - [Quotable](https://github.com/nprapps/quotable) - Quotable is an app that lets you make sharable images out of quotations.
 
+
+## Data & APIs
+
+ - [Helium News Bias Corpus](https://huggingface.co/datasets/HeliumTrades/helium-news-bias-corpus) - Free snapshot of 212 news outlets scored on 37 framing dimensions (fear, credibility, political lean, etc.), plus a live CORS API and [interactive explorer](https://connerlambden.github.io/helium-news-explorer/). Model-derived source-level scores; MIT license. Author: Helium Trades / Conner Lambden.
+
 ## Resources
 - [Awesome Science Writing](https://github.com/HussainAther/awesome-science-writing) - Resources for science writers
