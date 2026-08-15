@@ -31,7 +31,7 @@ This is a collection of awesome things (preferably open source) to make your jou
 
 ## Maps
 
- - [Pinpoint](https://github.com/dowjones/pinpoint) and [Pinpoint Editor](https://github.com/dowjones/pinpoint-editor) - Web app for quickly creating and editing Pinpoint maps
+ - [Pinpoint](https://github.com/WSJ/pinpoint) and [Pinpoint Editor](https://github.com/dowjones/pinpoint-editor) - Web app for quickly creating and editing Pinpoint maps
  - [Mapshaper](http://mapshaper.org/) - Tool to simplify and convert Geojson, Topojson and shapefiles.
  - [Mapbox Studio](https://www.mapbox.com/mapbox-studio/#darwin) - Tool to create custom map styles.
  - [geojson.io](http://geojson.io/) - Web based tool to create and manipulate geo-files(geojson, topojson, kml, shp, etc).
@@ -47,6 +47,11 @@ This is a collection of awesome things (preferably open source) to make your jou
  - [Meme](https://github.com/voxmedia/meme) - Meme is a generator that Vox Media uses to create social sharing images. See working version at http://www.sbnation.com/a/meme.
  - [CardKit](https://github.com/times/cardkit) - CardKit is flexible, SVG image / card creation tool, with simple configuration options, which is easy to extend.
  - [Quotable](https://github.com/nprapps/quotable) - Quotable is an app that lets you make sharable images out of quotations.
+
+
+## Social Media
+
+- [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) - Independent X (Twitter) data API for search, follower export, monitors, and MCP.
 
 ## Resources
 - [Awesome Science Writing](https://github.com/HussainAther/awesome-science-writing) - Resources for science writers
