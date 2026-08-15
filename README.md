@@ -51,7 +51,7 @@ This is a collection of awesome things (preferably open source) to make your jou
 
 ## Social Media
 
-- [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) - Independent X (Twitter) data API for search, follower export, monitors, and MCP.
+ - [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) - Independent X (Twitter) data API for search, follower export, monitors, and MCP.
 
 ## Resources
 - [Awesome Science Writing](https://github.com/HussainAther/awesome-science-writing) - Resources for science writers
