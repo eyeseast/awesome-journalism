@@ -50,3 +50,4 @@ This is a collection of awesome things (preferably open source) to make your jou
 
 ## Resources
 - [Awesome Science Writing](https://github.com/HussainAther/awesome-science-writing) - Resources for science writers
+- [Xcelcor](https://xcelcor.com) - Free scam alerts, breach coverage and FTC-backed phone-complaint data journalists can cite, plus plain-English security tools (no sign-up).
